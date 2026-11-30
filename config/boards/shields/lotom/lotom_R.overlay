@@ -102,14 +102,14 @@
 
 // SPI設定 (PMW3610用) - SPI1を使用してI2C0との競合を回避
 &pinctrl {
-    spi0_default: spi0_default {
+    spi1_default: spi1_default {
         group1 {
             psels = <NRF_PSEL(SPIM_SCK, 1, 13)>,
                     <NRF_PSEL(SPIM_MOSI, 1, 14)>,
                     <NRF_PSEL(SPIM_MISO, 1, 14)>;
         };
     };
-    spi0_sleep: spi0_sleep {
+    spi1_sleep: spi1_sleep {
         group1 {
             psels = <NRF_PSEL(SPIM_SCK, 1, 13)>,
                     <NRF_PSEL(SPIM_MOSI, 1, 14)>,
